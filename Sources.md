@@ -10,6 +10,7 @@ générateur de sources utilisé : https://www.scribbr.fr/generateur-apa/
 * Comment accorder sa guitare. (2012, août 14). Guitare pour Débutant. Consulté le 4 novembre 2021, à l’adresse https://www.guitarepourdebutant.fr/les-conseils/comment-accorder-sa-guitare/
 * Determine frequency from signal data in MATLAB. (2013, 7 mars). Stack Overflow. Consulté le 9 novembre 2021, à l’adresse https://stackoverflow.com/questions/15261122/determine-frequency-from-signal-data-in-matlab
 * Estimate fundamental frequency of audio signal. (s. d.). MathWorks. Consulté le 9 novembre 2021, à l’adresse https://nl.mathworks.com/help/audio/ref/pitch.html
+* How do I print (output) in Matlab? (2017, 20 mars). DspGuru. Consulté le 9 novembre 2021, à l’adresse https://dspguru.com/dsp/faqs/matlab/print-output-matlab/
 * How to compute frequency of data using FFT? (2010, 19 novembre). Stack Overflow. Consulté le 9 novembre 2021, à l’adresse https://stackoverflow.com/questions/4225432/how-to-compute-frequency-of-data-using-fft
 * MathWorks. (s. d.). Record and Play Audio. Consulté le 9 novembre 2021, à l’adresse https://nl.mathworks.com/help/matlab/import_export/record-and-play-audio.html
 * MatLab. (s. d.). Finding the frequency value of a signal. MathWorks. Consulté le 9 novembre 2021, à l’adresse https://nl.mathworks.com/matlabcentral/answers/160059-finding-the-frequency-value-of-a-signal
@@ -19,5 +20,4 @@ générateur de sources utilisé : https://www.scribbr.fr/generateur-apa/
 * Programming a Guitar Tuner with Python. (2020, 13 mai). Chciken. Consulté le 4 novembre 2021, à l’adresse https://www.chciken.com/digital/signal/processing/2020/05/13/guitar-tuner.html
 * Qu’est ce qu’une octave et comment les trouver sur un ukulélé ? (2019, 30 octobre). UkuleleMasterclass. Consulté le 4 novembre 2021, à l’adresse https://ukulele-masterclass.com/fr/definition-octave-comment-trouver/
 * Using MATLAB to record audio. (s. d.). Ece research. Consulté le 9 novembre 2021, à l’adresse http://ece-research.unm.edu/hayat/ece314_05/audio_matlab.html
-* How do I print (output) in Matlab? (2017, 20 mars). DspGuru. Consulté le 9 novembre 2021, à l’adresse https://dspguru.com/dsp/faqs/matlab/print-output-matlab/
-
+* Scribbr. (2020, 2 septembre). Générateur gratuit de sources au format APA. Consulté le 4 novembre 2021, à l’adresse https://www.scribbr.fr/generateur-apa/
