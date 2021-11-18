@@ -19,3 +19,9 @@
    * 1-2 : Cécile, Miguel
    * 3-4 : Aurélien, Clémentine 
    * Cahier de charges 
+
+
+* corriger le code et le mettre en commun : rdv dimanche 11h 21/11
+* rdv dimanche 28 10H : 
+  * démarrer interface (lancer l'enregistrement, afficher la frequence, design du bouton corde) 
+  * automatiser - manuel notes (miguel cécile)
