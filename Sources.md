@@ -21,3 +21,9 @@ générateur de sources utilisé : https://www.scribbr.fr/generateur-apa/
 * Qu’est ce qu’une octave et comment les trouver sur un ukulélé ? (2019, 30 octobre). UkuleleMasterclass. Consulté le 4 novembre 2021, à l’adresse https://ukulele-masterclass.com/fr/definition-octave-comment-trouver/
 * Using MATLAB to record audio. (s. d.). Ece research. Consulté le 9 novembre 2021, à l’adresse http://ece-research.unm.edu/hayat/ece314_05/audio_matlab.html
 * Scribbr. (2020, 2 septembre). Générateur gratuit de sources au format APA. Consulté le 4 novembre 2021, à l’adresse https://www.scribbr.fr/generateur-apa/
+
+
+* https://stackoverflow.com/questions/15308514/how-to-draw-more-than-one-square-in-tkinters-canvas (26/11/2021)
+* https://www.pythontutorial.net/tkinter/tkinter-window/
+* https://www.pythontutorial.net/tkinter/tkinter-button/
+*https://www.geeksforgeeks.org/python-tkinter-moving-objects-using-canvas-move-method/
