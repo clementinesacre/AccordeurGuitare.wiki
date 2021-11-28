@@ -20,12 +20,13 @@
    * 3-4 : Aurélien, Clémentine 
    * Cahier de charges 
 
+* Pour dimanche 21/11 : 
+   * corriger le code et le mettre en commun
 
-* corriger le code et le mettre en commun : rdv dimanche 11h 21/11
-* rdv dimanche 28 10H : 
-  * démarrer interface (lancer l'enregistrement, afficher la frequence, design du bouton corde) 
-  * automatiser - manuel notes (miguel cécile)
+* Rendez-vous dimanche 28/11 10H : 
+  * démarrer interface (lancer l'enregistrement, afficher la fréquence, design du bouton corde) (Aurélien, Clémentine)
+  * automatiser - manuel notes (Miguel, Cécile)
 
 * Pour jeudi 02/12/2021 : 
-   * interface (truc plus joli, afficher les tons corrects sur l'échelle les trucs en bleu),  faire plusieurs accordage sur l'interface - (auré, miguel)
-   * enregistrer en continu (clem, cécile)
+   * interface (truc plus joli, afficher les tons corrects sur l'échelle les trucs en bleu),  faire plusieurs accordage sur l'interface (Aurélien, Miguel)
+   * enregistrer en continu (Cécile, Clémentine)
