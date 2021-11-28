@@ -25,3 +25,7 @@
 * rdv dimanche 28 10H : 
   * démarrer interface (lancer l'enregistrement, afficher la frequence, design du bouton corde) 
   * automatiser - manuel notes (miguel cécile)
+
+* Pour jeudi 02/12/2021 : 
+   * interface (truc plus joli, afficher les tons corrects sur l'échelle les trucs en bleu),  faire plusieurs accordage sur l'interface - (auré, miguel)
+   * enregistrer en continu (clem, cécile)
