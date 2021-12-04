@@ -22,8 +22,19 @@ générateur de sources utilisé : https://www.scribbr.fr/generateur-apa/
 * Using MATLAB to record audio. (s. d.). Ece research. Consulté le 9 novembre 2021, à l’adresse http://ece-research.unm.edu/hayat/ece314_05/audio_matlab.html
 * Scribbr. (2020, 2 septembre). Générateur gratuit de sources au format APA. Consulté le 4 novembre 2021, à l’adresse https://www.scribbr.fr/generateur-apa/
 
+(26/11/2021)
 
-* https://stackoverflow.com/questions/15308514/how-to-draw-more-than-one-square-in-tkinters-canvas (26/11/2021)
+* https://stackoverflow.com/questions/15308514/how-to-draw-more-than-one-square-in-tkinters-canvas
 * https://www.pythontutorial.net/tkinter/tkinter-window/
 * https://www.pythontutorial.net/tkinter/tkinter-button/
 *https://www.geeksforgeeks.org/python-tkinter-moving-objects-using-canvas-move-method/
+
+
+(03 et 04/12/2021)
+* https://python-sounddevice.readthedocs.io/en/0.4.3/examples.html
+* https://numpy.org/doc/stable/reference/generated/numpy.fft.rfft.html
+* https://numpy.org/doc/stable/reference/generated/numpy.mean.html
+* https://askcodez.com/dessiner-des-rectangles-sur-une-image-dans-matlab.html
+* https://www.geeksforgeeks.org/how-to-use-thread-in-tkinter-python/
+* https://stackoverflow.com/questions/43729836/python-tkinter-canvas-inside-canvas
+* https://stackoverflow.com/questions/52792254/canvas-text-update-python3-tkinter
