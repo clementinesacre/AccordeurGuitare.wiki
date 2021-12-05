@@ -30,3 +30,9 @@
 * Pour jeudi 02/12/2021 : 
    * interface (truc plus joli, afficher les tons corrects sur l'échelle les trucs en bleu),  faire plusieurs accordage sur l'interface (Aurélien, Miguel)
    * enregistrer en continu (Cécile, Clémentine)
+
+* Pour mardi 07/12/2021 : 
+   * faire un bouton stop pour arrêter proprement l'enregistrement
+   * filtrer le signal
+   * Modifier la fréquence a atteindre sur l'échelle (pas une fréquence mais une note)
+   * Ajouter photo guitare et positionner les boutons
